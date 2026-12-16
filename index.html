@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meghna Vinod, AI Engineer</title>
+<meta name="description" content="Meghna Vinod builds AI agents and tests them until people can rely on them. Projects, demos and contact.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://meghnavinod144.github.io/portfolio/">
+<meta property="og:title" content="Meghna Vinod, AI Engineer"><meta property="og:description" content="I build AI agents and test them until people can rely on them.">
+<meta property="og:image" content="https://meghnavinod144.github.io/portfolio/media/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230d5560'/><path d='M7 24V9l9 9 9-9v15' fill='none' stroke='%23ffd27a' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#10282c;--soft:#48605f;--sea:#0d5560;--deep:#083c45;--sun:#ffd27a;--line:#d5dfdd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+a{color:inherit}
+img,video{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid #e09a00;outline-offset:3px;border-radius:4px}
+.in{width:min(1180px,100% - 40px);margin-inline:auto}
+header{position:relative;background:linear-gradient(#ffc08a,#ffab7c 34%,#ffc98b 64%);overflow:hidden}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero,nav{position:relative}
+nav{position:relative;display:flex;gap:6px 26px;align-items:center;padding:20px 0;flex-wrap:wrap}
+nav b{font-size:21px;margin-right:auto}
+nav a{text-decoration:none;padding:10px 0;font-weight:500}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{padding:clamp(36px,4.6vw,66px) 0 clamp(390px,35vw,470px)}
+h1{font-size:clamp(36px,4.6vw,60px);line-height:1.04;font-weight:750;letter-spacing:-.015em;max-width:13.5em;text-wrap:balance}
+.hero p{font-size:20px;max-width:31em;margin-top:18px}
+h2{font-size:clamp(30px,3.7vw,46px);line-height:1.06;font-weight:750;letter-spacing:-.01em;text-wrap:balance}
+h3{font-size:23px;line-height:1.2;font-weight:700}
+section{padding:clamp(56px,7vw,104px) 0}
+.lead{font-size:19px;max-width:38em;margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:4px 22px;border-radius:8px;font:600 17px/1 "Anek Latin",system-ui,sans-serif;text-decoration:none;background:var(--ink);color:#fff;border:0;cursor:pointer}
+.btn:hover{background:#000}
+.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.crew{background:var(--deep);color:#eefaf8}
+.crew .btn:not(.alt){background:var(--sun);color:#2b1c00}
+.try{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);margin-top:44px;align-items:start}
+.facts{display:grid;gap:18px}
+.facts div{border-top:1px solid #ffffff40;padding-top:12px}
+.facts dt{color:#b9dcd9}
+.facts dd{font-size:24px;font-weight:650;line-height:1.25}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:10px}
+legend{font-size:23px;font-weight:700;margin-bottom:14px;padding:0}
+label{display:grid;grid-template-columns:24px 1fr auto;gap:2px 12px;padding:15px 18px;border-radius:10px;background:#0d505a;cursor:pointer;border:2px solid transparent}
+label:hover{background:#115c67}
+label:has(:checked){border-color:var(--sun);background:#115c67}
+label input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--sun)}
+label b{font-size:19px}
+label small{grid-column:2/-1;font-size:16px;color:#cfe8e5}
+#out{margin-top:16px;border-radius:10px;padding:18px 20px;background:#fff;color:var(--ink);min-height:112px}
+#out b{display:block;font-size:20px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+.note{color:#b9dcd9;font-size:15px;margin-top:14px}
+.film{margin-top:clamp(40px,5vw,72px)}
+.film video,.shot{width:100%;border-radius:12px;background:#0b1620}
+.film figcaption{margin-top:10px;font-size:16px;color:#b9dcd9}
+.asst{background:#ffe9cf}
+.ryd{background:#d9eeec}.ryd .film{margin-top:32px}.ryd .film figcaption{color:#24504f}.ryd .pts{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px 40px}
+.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,4.5vw,68px);align-items:center}
+.pts{list-style:none;padding:0;margin-top:22px;display:grid;gap:10px}
+.pts li{border-top:1px solid #10282c33;padding-top:10px}
+.doc .split{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}
+.phone{border-radius:22px;border:1px solid var(--line);width:min(340px,100%);margin-inline:auto;box-shadow:0 18px 40px #083c4526}
+.doc .small{margin-top:clamp(56px,7vw,96px);padding-top:44px;border-top:2px solid var(--ink);grid-template-columns:minmax(0,4fr) minmax(0,7fr)}.small h3{font-size:30px;margin-bottom:10px}.web{border-radius:12px;border:1px solid var(--line)}
+.work{background:var(--sea);color:#fff}
+.jobs{margin-top:34px}
+.jobs>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:6px 40px;padding:24px 0;border-top:1px solid #ffffff66}
+.jobs p{max-width:44em}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 48px;margin-top:34px}
+.skills h3{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:6px}
+footer{background:var(--deep);color:#fff;padding:clamp(56px,7vw,96px) 0 34px}
+footer .btn{background:var(--sun);color:#2b1c00}
+footer .btn.alt{background:none;color:#fff}
+footer small{display:block;margin-top:60px;font-size:15px;color:#b9dcd9}
+@media(max-width:820px){.try,.split,.doc .split,.doc .small,.jobs>div{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}nav b{width:100%}.hero{padding-top:20px;padding-bottom:350px}header>svg{top:auto;height:430px}}
+@media(max-width:520px){.skills{grid-template-columns:minmax(0,1fr)}nav{gap:0 20px}}
+@media(prefers-reduced-motion:no-preference){.cloud{animation:d 70s ease-in-out infinite alternate}.g0,.g1,.g2{transform-box:fill-box;transform-origin:center;animation:s 3.4s ease-in-out infinite alternate}.g1{animation-delay:-1.2s}.g2{animation-delay:-2.3s}.foam{animation:w 6s ease-in-out infinite alternate}@keyframes d{to{transform:translateX(60px)}}@keyframes s{to{transform:scaleX(.72)}}@keyframes w{to{transform:translateY(5px)}}}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 1440 860" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3a671"/><stop offset=".22" stop-color="#c98f86"/><stop offset=".6" stop-color="#3f8f98"/><stop offset="1" stop-color="#1f7480"/></linearGradient>
+<linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ae7c"/><stop offset="1" stop-color="#f6cf9c"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#fff3c4" stop-opacity=".95"/><stop offset=".35" stop-color="#ffdf95" stop-opacity=".55"/><stop offset="1" stop-color="#ffdf95" stop-opacity="0"/></radialGradient>
+<linearGradient id="sol" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff6d2"/><stop offset="1" stop-color="#ffc355"/></linearGradient>
+<clipPath id="above"><path d="M0 0H1440V560H0Z"/></clipPath><clipPath id="um"><path d="M-120 0C-104-84-52-112 0-112S104-84 120 0C100-14 76-14 60 0 42-14 18-14 0 0-18-14-42-14-60 0-76-14-100-14-120 0Z"/></clipPath></defs>
+<g clip-path="url(#above)"><circle cx="1010" cy="515" r="430" fill="url(#glow)"/><circle cx="1010" cy="515" r="98" fill="url(#sol)"/></g>
+<g class="cloud"><path d="M1060 322c44-26 112-30 150-12 46-16 120-6 150 12-70 12-210 14-300 0Z" fill="#fff0d0" opacity=".85"/><path d="M1180 372c50-18 130-18 190 0-56 9-134 9-190 0Z" fill="#ff9f80" opacity=".6"/><path d="M640 436c54-18 140-20 204 0-60 10-146 10-204 0Z" fill="#fff0d0" opacity=".7"/><path d="M60 470c70-20 190-20 260 0-80 11-184 11-260 0Z" fill="#ff9f80" opacity=".45"/></g>
+<g fill="none" stroke="#4a2b3f" stroke-width="3.5" stroke-linecap="round"><path d="M842 330q12-13 22 0q10-13 22 0"/><path d="M898 362q9-10 17 0q8-10 17 0"/><path d="M800 372q8-9 15 0q7-9 15 0"/></g>
+<rect y="560" width="1440" height="200" fill="url(#sea)"/>
+<g fill="#fff0bd"><path class="g0" d="M912 570Q1018 567.6 1123 570Q1018 572.4 912 570Z"/><path class="g1" d="M910 579Q1024 576.6 1138 579Q1024 581.8 910 579Z"/><path class="g2" d="M916 588Q1024 585.7 1131 588Q1024 591.1 916 588Z"/><path class="g0" d="M947 598Q1009 594.7 1071 598Q1009 600.5 947 598Z"/><path class="g1" d="M900 607Q1015 603.7 1130 607Q1015 609.9 900 607Z"/><path class="g2" d="M888 616Q998 612.8 1107 616Q998 619.2 888 616Z"/><path class="g0" d="M919 625Q1002 621.8 1085 625Q1002 628.6 919 625Z"/><path class="g1" d="M928 634Q1012 630.8 1097 634Q1012 638.0 928 634Z"/><path class="g2" d="M947 644Q1001 639.8 1055 644Q1001 647.4 947 644Z"/><path class="g0" d="M955 653Q1023 648.9 1092 653Q1023 656.7 955 653Z"/><path class="g1" d="M902 662Q999 657.9 1096 662Q999 666.1 902 662Z"/><path class="g2" d="M897 671Q998 666.9 1100 671Q998 675.5 897 671Z"/><path class="g0" d="M904 680Q998 676.0 1092 680Q998 684.8 904 680Z"/><path class="g1" d="M962 690Q1022 685.0 1082 690Q1022 694.2 962 690Z"/><path class="g2" d="M926 699Q1001 694.0 1075 699Q1001 703.6 926 699Z"/><path class="g0" d="M897 708Q1022 703.0 1147 708Q1022 713.0 897 708Z"/><path class="g1" d="M941 717Q1025 712.1 1108 717Q1025 722.3 941 717Z"/></g>
+<path d="M955 655q25-7 50 0M1319 612q17-5 35 0M1354 675q28-7 57 0M432 701q33-8 66 0M249 632q21-6 42 0M110 604q16-5 32 0M852 624q19-6 39 0M956 585q13-5 25 0M448 629q20-6 41 0M683 691q31-7 62 0M684 626q20-6 40 0M99 677q29-7 57 0M52 712q35-8 70 0M1186 682q30-7 59 0M1107 587q13-5 26 0M818 633q21-6 42 0M84 586q13-5 26 0M1338 609q17-5 33 0M1063 611q17-5 34 0M1320 706q34-8 68 0M510 630q20-6 41 0M1090 653q25-7 49 0M1053 599q15-5 30 0M1206 689q31-7 62 0M1325 590q13-5 27 0M490 597q15-5 29 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".32"/>
+<g transform="translate(560 566)"><path d="M-30 0H34L22 15H-18Z" fill="#4a2b3f"/><path d="M0-4V-74L38-10Z" fill="#fff4dd"/><path d="M-5-4V-60L-28-10Z" fill="#ffd9a3"/></g>
+<path d="M0 744C180 706 340 756 560 738S960 700 1150 722 1360 716 1440 702V860H0Z" fill="#c98a63"/>
+<path d="M0 752C180 716 340 766 560 748S960 710 1150 732 1360 726 1440 712V860H0Z" fill="url(#sand)"/>
+<path class="foam" d="M0 744C180 706 340 756 560 738S960 700 1150 722 1360 716 1440 702V716C1360 730 1300 734 1150 736S770 734 560 753 180 722 0 760Z" fill="#fffaf0"/>
+<g fill="#d99a68" opacity=".55"><ellipse cx="330" cy="812" rx="13" ry="5"/><ellipse cx="376" cy="798" rx="13" ry="5"/><ellipse cx="428" cy="812" rx="13" ry="5"/><ellipse cx="476" cy="797" rx="13" ry="5"/><ellipse cx="528" cy="808" rx="13" ry="5"/><ellipse cx="578" cy="792" rx="13" ry="5"/></g>
+<ellipse cx="1300" cy="821" rx="136" ry="13" fill="#b97a50" opacity=".5"/>
+<g transform="translate(1250 690) rotate(9)"><path d="M-3-100H4V128H-3Z" fill="#7a4a35"/><g clip-path="url(#um)"><path d="M-120-112H120V0H-120Z" fill="#fff7e6"/><path d="M-120 0C-104-84-52-112 0-112-34-90-56-50-60 0Z" fill="#17707c"/><path d="M0-112C-22-84-24-40-22 0H22C24-40 22-84 0-112Z" fill="#17707c"/><path d="M120 0C104-84 52-112 0-112 34-90 56-50 60 0Z" fill="#17707c"/></g></g>
+<g transform="translate(1338 814)"><path d="M-74 2L-40-46-32-42-66 6Z" fill="#7a4a35"/><path d="M-44-50C-30-20-4-16 62-14L66-4C0-4-38-8-54-44Z" fill="#ffc355"/><path d="M50-10l8 0 10 18h-8Z" fill="#7a4a35"/></g>
+</svg>
+<div class="in">
+<nav aria-label="Main"><b>Meghna Vinod</b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div><h1>I build AI agents and test them until people can rely on them.</h1>
+<p>I'm an AI Solution Architect Intern at Napster Corp, and a 2026 Computer Science graduate from Kerala, India.</p>
+<div class="links"><a class="btn" href="#projects">See my projects</a><a class="btn alt" href="https://github.com/meghnavinod144">GitHub</a></div></div>
+</div>
+</div></header>
+<main>
+<section class="crew" id="projects"><div class="in">
+<h2>Agentic Supply Chain Crew</h2>
+<p class="lead">Six AI agents investigate a factory problem and a manager agent recommends a fix. Then everything stops until a person decides. Here, that person is you.</p>
+<div class="try">
+<dl class="facts"><div><dt>The problem</dt><dd>A steel delivery is 5 days late</dd></div><div><dt>What's missing</dt><dd>60 units, needed by 13 November</dd></div><div><dt>Who checked</dt><dd>Supplier, inventory, production, logistics, quality and risk agents</dd></div></dl>
+<form id="f1"><fieldset><legend>How should the factory fix it?</legend>
+<label><input type="radio" name="o" value="t" checked><b>Move 60 units from the Pune warehouse</b><b>₹9,000</b><small>Arrives 11 November. The crew recommends this.</small></label>
+<label><input type="radio" name="o" value="b"><b>Buy 60 from Beta Metals</b><b>₹69,000</b><small>Arrives 13 November.</small></label>
+<label><input type="radio" name="o" value="g"><b>Buy 60 from Gamma Alloys</b><b>₹63,000</b><small>Arrives 17 November.</small></label></fieldset>
+<div class="bar"><button class="btn">Approve</button></div>
+<div id="out" aria-live="polite"><b>Waiting for your decision</b>Nothing changes in the factory until you approve.</div></form>
+</div>
+<p class="note">This is a small replay with the options from my demo. The factory is made up.</p>
+<figure class="film"><video controls muted playsinline preload="none" poster="media/crew.jpg" src="media/crew.mp4" aria-label="One minute demo of the Agentic Supply Chain Crew app"></video><figcaption>The real app, in one minute. No sound.</figcaption></figure>
+<p class="lead">I extended the open-source Titan Operations Sentinel with the six agents, the manager, the approval step and a new web app, then evaluated it on 11 simulated scenarios. Built with Python, LangGraph, Gemini, FastAPI and React.</p>
+<div class="links"><a class="btn" href="https://github.com/meghnavinod144/agentic-supply-chain-crew">See the code</a></div>
+</div></section>
+<section class="ryd"><div class="in">
+<h2>Rydo</h2>
+<p class="lead">Book a taxi by talking, in English or Malayalam. Made first for people who can't see the screen well.</p>
+<figure class="film"><video controls playsinline preload="none" poster="media/rydo.jpg" src="media/rydo.mp4" aria-label="One minute demo of booking a ride by voice in Rydo"></video><figcaption>The real app, in one minute. Turn the sound on. The rider's voice is computer-made, and the drivers and prices are samples.</figcaption></figure>
+<ul class="pts"><li>Gemini finds the place. Code works out the price, and only a clear yes books the ride</li><li>If Gemini is busy, simple rules answer instead, with the same checks</li><li>Passed all 34 of my tricky test conversations, like "Do not book a ride" and "yes but not now"</li><li>Flutter, Node.js, MongoDB, Socket.IO and Gemini</li></ul>
+<div class="links"><a class="btn" href="https://github.com/meghnavinod144/rydo">See the code</a></div>
+</div></section>
+<section class="asst"><div class="in split">
+<div><h2>AI Career Assistant</h2><p class="lead">It plans your workday, prepares you for meetings and turns rough notes into messages you can send.</p>
+<ul class="pts"><li>Write or speak in 20 languages, including Malayalam</li><li>Rejects numbers and quotes that aren't in your own data</li><li>63 automated tests run on GitHub</li><li>Python, FastAPI, Gemini, React and Docker</li></ul>
+<div class="links"><a class="btn" href="https://github.com/meghnavinod144/ai-career-assistant-app">See the code</a></div></div>
+<video class="shot" controls muted playsinline preload="none" poster="media/assistant.jpg" src="media/assistant.mp4" aria-label="Two minute demo of the AI Career Assistant"></video>
+</div></section>
+<section class="doc"><div class="in"><div class="split">
+<div><h2>ClearDoc</h2><p class="lead">Take a photo of a confusing bill, lab report or agreement, and ask questions about it. Every answer shows the text it came from.</p>
+<ul class="pts"><li>Reads photos and PDFs with OCR</li><li>Finds the right passage with embeddings and similarity search</li><li>Answered 18 of 19 test questions correctly</li><li>Answers in English, Hindi or Malayalam</li><li>Python, FastAPI, Gemini, Tesseract and Docker</li></ul>
+<div class="links"><a class="btn" href="https://github.com/meghnavinod144/cleardoc">See the code</a></div></div>
+<img class="phone" src="media/cleardoc.png" width="780" height="1325" loading="lazy" alt="ClearDoc showing the due date, units and total it found in a sample electricity bill">
+</div>
+<div class="split small"><div><h3>Crop Phenotyping</h3><p>College team project. I built the web pages for a cauliflower monitoring system covering disease, growth stage and head weight. The results it shows are samples.</p><div class="links"><a class="btn" href="https://github.com/meghnavinod144/CropPhenotyping">See the code</a></div></div><img class="web" src="media/crop.png" width="1280" height="600" loading="lazy" alt="Crop Phenotyping home page with head weight, disease and growth stage options"></div>
+</div></section>
+<section class="asst"><div class="in"><h2>How I make AI reliable</h2><div class="skills">
+<div><h3>Code checks the AI</h3><p>In the Supply Chain Crew, code calculates every number and decides which options can work. My Career Assistant rejects quotes and numbers it can't find in your data.</p></div>
+<div><h3>A person decides</h3><p>The crew's agents can only read the database. A change happens after a named person approves it, and the log keeps that name.</p></div>
+<div><h3>Tests come before trust</h3><p>I write test questions with known answers, including some the AI should refuse. If it makes something up, the test fails.</p></div>
+</div></div></section>
+<section class="work" id="experience"><div class="in"><h2>Experience and education</h2><div class="jobs">
+<div><p>May 2026 to now</p><div><h3>AI Solution Architect Intern, Napster Corp</h3><p>I develop AI agents for sales, finance and productivity, and own one agent in the sales crew. I test agents in chat and voice, and trace wrong answers back to their cause.</p></div></div>
+<div><p>June 2025</p><div><h3>Machine Learning Intern, Techmaghi</h3><p>Fake news detection and movie recommendation in Python, under Kerala Startup Mission.</p></div></div>
+<div><p>January to April 2025</p><div><h3>Full-Stack Development Intern, Hexinox</h3><p>Web applications with MongoDB, Express, React and Node.js, including an event management system.</p></div></div>
+<div><p>December 2024 to January 2025</p><div><h3>Web Development Intern, ICT</h3><p>A cricket website in React with live scores, schedules and player statistics.</p></div></div>
+<div><p>2022 to 2026</p><div><h3>B.Tech in Computer Science and Engineering</h3><p>Mar Baselios College of Engineering and Technology, Thiruvananthapuram. I took part in the preliminary round of Smart India Hackathon 2024, and I'm a member of SheBuildTechs under Kerala Startup Mission.</p></div></div>
+</div></div></section>
+<section id="skills"><div class="in"><h2>What I work with</h2><div class="skills">
+<div><h3>AI</h3><p>Agents, multi-agent systems, RAG, embeddings, tool calling, prompt engineering, LLM evaluation</p></div>
+<div><h3>Frameworks</h3><p>LangGraph, LangChain, Gemini API, FastAPI, React, Node.js, Express</p></div>
+<div><h3>Languages</h3><p>Python, JavaScript, SQL, HTML, CSS</p></div>
+<div><h3>Data</h3><p>MongoDB, SQLite, Pandas, Matplotlib, Seaborn</p></div>
+<div><h3>Tools</h3><p>Git, GitHub Actions, Docker, pytest, Claude Code</p></div>
+<div><h3>Learning now</h3><p>AWS</p></div>
+</div></div></section>
+</main>
+<footer id="contact"><div class="in"><h2>Let's talk</h2><p class="lead">Email is the best way to reach me.</p>
+<div class="links"><a class="btn" href="mailto:meghnavinod144@gmail.com">meghnavinod144@gmail.com</a><a class="btn alt" href="https://www.linkedin.com/in/meghna-vinod-070638256">LinkedIn</a><a class="btn alt" href="https://github.com/meghnavinod144">GitHub</a></div>
+<small>Meghna Vinod, 2026</small></div></footer>
+<script>{
+const R={t:['Approved. The steel arrives in time.','The customer order stays on schedule. The cost is that Pune is left with 20 units, below its reorder point of 50, so it needs restocking.'],
+b:['Approved. It works, but it costs ₹60,000 more.','The steel arrives on the last possible day, from a supplier with a lower quality score of 91%.'],
+g:['Blocked. This one arrives 4 days too late.','The customer would get their order late, so the code refuses it, even if an AI or a person picks it.']};
+const f=document.getElementById('f1'),o=document.getElementById('out'),show=(a,b)=>{const h=document.createElement('b');h.textContent=a;o.replaceChildren(h,b)};
+f.addEventListener('submit',e=>{e.preventDefault();show(...R[f.elements.o.value])});
+f.addEventListener('change',()=>show('Waiting for your decision','Nothing changes in the factory until you approve.'));
+}</script>
+</body></html>
