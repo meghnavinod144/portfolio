@@ -62,6 +62,10 @@ label small{grid-column:2/-1;font-size:16px;color:#cfe8e5}
 .film video,.shot{width:100%;border-radius:12px;background:#0b1620}
 .film figcaption{margin-top:10px;font-size:16px;color:#b9dcd9}
 .asst{background:#ffe9cf}
+.nex{background:#f3f1fb}.nexshot{margin-top:36px;border:1px solid #dedbef;box-shadow:0 20px 50px #2a1f6a1f}
+.nexgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:40px}.nexgrid h3{margin-bottom:8px}
+.nexpts{grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:10px 40px;margin-top:32px}.note2{color:var(--soft);font-size:15px;margin-top:16px}
+@media(max-width:820px){.nexgrid{grid-template-columns:minmax(0,1fr)}}
 .ryd{background:#d9eeec}.ryd .film{margin-top:32px}.ryd .film figcaption{color:#24504f}.ryd .pts{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px 40px}
 .split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,4.5vw,68px);align-items:center}
 .pts{list-style:none;padding:0;margin-top:22px;display:grid;gap:10px}
@@ -115,7 +119,20 @@ footer small{display:block;margin-top:60px;font-size:15px;color:#b9dcd9}
 </div>
 </div></header>
 <main>
-<section class="crew" id="projects"><div class="in">
+<section class="nex" id="projects"><div class="in">
+<h2>NexaLedger</h2>
+<p class="lead">A finance dashboard you can ask questions. "Why did marketing rise in November?" gets a plain answer, and every number in it is checked against the company's own calculations before you see it.</p>
+<img class="shot nexshot" src="media/nexaledger.jpg" width="1800" height="1125" loading="lazy" alt="NexaLedger dashboard for a made-up retail company: revenue, margin and profit cards, a revenue and expenses chart, a revenue forecast and a list of things that need attention">
+<div class="nexgrid">
+<div><h3>Answers you can check</h3><p>If the AI writes a number the calculations didn't produce, the answer is replaced. Tested by changing numbers on purpose: 41 of 41 caught.</p></div>
+<div><h3>An agent that picks its tools</h3><p>Claude or Gemini chooses among 8 finance tools, built with LangGraph. The same tools work inside Claude Desktop through an MCP server.</p></div>
+<div><h3>Search that understands meaning</h3><p>"Can I fly business class?" finds "economy class flights only". Keyword and vector search, then a Hugging Face reranker: right passage first 89% of the time, up from 58%.</p></div>
+</div>
+<ul class="pts nexpts"><li>Budgets, 3-month forecasts, duplicate payment checks and an Excel monthly report</li><li>Compared with Walmart, Target and Costco using their SEC filings</li><li>5 user roles, each company's data kept apart, and an activity log</li><li>Python, FastAPI, LangGraph, MCP, sqlite-vec, Hugging Face, Docker; 105 tests run on GitHub</li></ul>
+<p class="note2">The company and every amount in it are made up.</p>
+<div class="links"><a class="btn" href="https://github.com/meghnavinod144/nexaledger">See the code</a></div>
+</div></section>
+<section class="crew"><div class="in">
 <h2>Agentic Supply Chain Crew</h2>
 <p class="lead">Six AI agents investigate a factory problem and a manager agent recommends a fix. Then everything stops until a person decides. Here, that person is you.</p>
 <div class="try">
@@ -166,10 +183,10 @@ footer small{display:block;margin-top:60px;font-size:15px;color:#b9dcd9}
 <div><p>2022 to 2026</p><div><h3>B.Tech in Computer Science and Engineering</h3><p>Mar Baselios College of Engineering and Technology, Thiruvananthapuram. I took part in the preliminary round of Smart India Hackathon 2024, and I'm a member of SheBuildTechs under Kerala Startup Mission.</p></div></div>
 </div></div></section>
 <section id="skills"><div class="in"><h2>What I work with</h2><div class="skills">
-<div><h3>AI</h3><p>Agents, multi-agent systems, RAG, embeddings, tool calling, prompt engineering, LLM evaluation</p></div>
-<div><h3>Frameworks</h3><p>LangGraph, LangChain, Gemini API, FastAPI, React, Node.js, Express</p></div>
+<div><h3>AI</h3><p>Agents, multi-agent systems, RAG, embeddings, vector search, reranking, tool calling, MCP, prompt engineering, LLM evaluation</p></div>
+<div><h3>Frameworks</h3><p>LangGraph, LangChain, Hugging Face (Transformers, sentence-transformers), Claude and Gemini APIs, FastAPI, React, Node.js</p></div>
 <div><h3>Languages</h3><p>Python, JavaScript, SQL, HTML, CSS</p></div>
-<div><h3>Data</h3><p>MongoDB, SQLite, Pandas, Matplotlib, Seaborn</p></div>
+<div><h3>Data</h3><p>SQLite, sqlite-vec, MongoDB, Pandas, Matplotlib, Seaborn</p></div>
 <div><h3>Tools</h3><p>Git, GitHub Actions, Docker, pytest, Claude Code</p></div>
 <div><h3>Cloud</h3><p>AWS</p></div>
 </div></div></section>
